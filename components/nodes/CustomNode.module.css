@@ -1,0 +1,34 @@
+.node {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 8px;
+  padding: 12px;
+  min-width: 180px;
+  backdrop-filter: blur(8px);
+  color: white;
+  transition: all 0.3s;
+}
+.node:hover { transform: translateY(-4px); border-color: var(--cyan); }
+.compromised { border-color: var(--crimson) !important; background: rgba(255, 59, 92, 0.1); animation: node-compromise 1.5s infinite alternate; }
+
+@keyframes node-compromise {
+  from {
+    box-shadow: 0 0 10px rgba(255, 59, 92, 0.3);
+  }
+  to {
+    box-shadow: 0 0 25px rgba(255, 59, 92, 0.8), inset 0 0 15px rgba(255, 59, 92, 0.4);
+    border-color: #ff5b73 !important;
+  }
+}
+.target { box-shadow: 0 0 0 2px var(--amber); }
+.header { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.icon { font-size: 1.5rem; }
+.info { flex: 1; }
+.label { font-family: 'Syne', sans-serif; font-size: 0.9rem; font-weight: 700; }
+.ip { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--white-dim); }
+.statusDot { width: 8px; height: 8px; border-radius: 50%; }
+.dotGreen { background: var(--emerald); box-shadow: 0 0 5px var(--emerald); }
+.dotRed { background: var(--crimson); box-shadow: 0 0 5px var(--crimson); }
+.ports { display: flex; gap: 4px; flex-wrap: wrap; }
+.portChip { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 4px; }
+.handle { background: var(--cyan); width: 8px; height: 8px; border: none; }

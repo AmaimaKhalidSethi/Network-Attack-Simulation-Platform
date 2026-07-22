@@ -1,0 +1,123 @@
+.wizardContainer {
+  background: rgba(13, 25, 48, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  padding: 30px;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  color: white;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.wizardHeader {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.wizardTitle {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.5rem;
+  color: var(--cyan);
+  margin-bottom: 10px;
+}
+
+.stepIndicator {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  color: var(--white-dim);
+  background: rgba(0, 212, 255, 0.1);
+  padding: 4px 12px;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.optionsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.optionCard {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.optionCard:hover {
+  background: rgba(0, 212, 255, 0.1);
+  border-color: var(--cyan);
+  transform: translateY(-2px);
+}
+
+.optionCard.selected {
+  background: rgba(0, 212, 255, 0.2);
+  border-color: var(--cyan);
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.3);
+}
+
+.optionIcon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.optionTitle {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.optionDesc {
+  font-size: 0.8rem;
+  color: var(--white-dim);
+  margin-top: 8px;
+}
+
+.wizardFooter {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.navBtn {
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btnBack {
+  background: transparent;
+  border: 1px solid var(--white-dim);
+  color: white;
+}
+
+.btnBack:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.btnNext {
+  background: var(--cyan);
+  border: none;
+  color: #000;
+}
+
+.btnNext:hover {
+  background: #00e5ff;
+  box-shadow: 0 0 10px var(--cyan);
+}
+
+.btnNext:disabled {
+  background: rgba(0, 212, 255, 0.3);
+  color: rgba(0, 0, 0, 0.5);
+  cursor: not-allowed;
+  box-shadow: none;
+}

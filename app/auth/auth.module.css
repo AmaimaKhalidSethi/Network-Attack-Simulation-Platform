@@ -1,0 +1,19 @@
+.container { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; }
+.glow { position: absolute; width: 400px; height: 400px; background: radial-gradient(circle, rgba(0,212,255,0.1) 0%, transparent 70%); z-index: -1; }
+.card { width: 100%; max-width: 460px; padding: 40px; position: relative; display: flex; flex-direction: column; align-items: center; }
+.cornerTl, .cornerBr { position: absolute; width: 20px; height: 20px; border: 1px solid var(--cyan); }
+.cornerTl { top: 10px; left: 10px; border-right: none; border-bottom: none; }
+.cornerBr { bottom: 10px; right: 10px; border-left: none; border-top: none; }
+.logoRing { width: 60px; height: 60px; border: 1px dashed var(--cyan); border-radius: 50%; display: flex; align-items: center; justify-content: center; animation: spin-cw 10s linear infinite; margin-bottom: 20px; }
+.logoGlyph { font-size: 24px; color: var(--cyan); animation: spin-ccw 10s linear infinite; }
+.title { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.5rem; letter-spacing: 2px; margin-bottom: 30px; animation: glitch 4s infinite; }
+.tabs { display: flex; background: rgba(0,0,0,0.3); border-radius: 20px; padding: 4px; margin-bottom: 30px; width: 100%; }
+.tab { flex: 1; padding: 10px; border: none; background: transparent; color: var(--white-dim); font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; cursor: pointer; border-radius: 16px; transition: 0.3s; }
+.tab.active { background: var(--cyan); color: var(--bg-void); font-weight: bold; }
+.form { width: 100%; display: flex; flex-direction: column; gap: 20px; }
+.inputGroup label { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--white-dim); margin-bottom: 8px; display: block; }
+.inputGroup input { width: 100%; background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); padding: 12px; color: white; border-radius: 4px; font-family: 'JetBrains Mono', monospace; outline: none; transition: border-color 0.3s; }
+.inputGroup input:focus { border-color: var(--cyan); }
+.submit { width: 100%; margin-top: 10px; }
+.error { background: rgba(255,59,92,0.1); color: var(--crimson); padding: 10px; border-radius: 4px; border: 1px solid var(--crimson); font-size: 0.85rem; text-align: center; }
+.footer { margin-top: 20px; font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--emerald); }

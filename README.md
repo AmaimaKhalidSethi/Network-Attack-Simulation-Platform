@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Cy-Graph: Network Attack Simulation Platform
 
-## Getting Started
+Cy-Graph is a production-ready, dark-ops themed Next.js web application designed for cybersecurity education. It allows users to define enterprise network topologies, select vulnerability entry points, launch simulated attacks (like Ransomware, DDoS, and Lateral Movement), and visualize the spread in real-time.
 
-First, run the development server:
+## Tech Stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+*   **Framework:** Next.js 14 (App Router)
+*   **Language:** JavaScript (Node.js / React)
+*   **Styling:** Pure CSS Modules (Glassmorphism aesthetic)
+*   **Database:** MongoDB Atlas via Mongoose
+*   **Authentication:** NextAuth.js (Credentials Provider + bcryptjs)
+*   **Visualization:** React Flow
+*   **AI Integration:** Groq SDK (llama3-70b-8192)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Prerequisites
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Before running this project, ensure you have the following installed and configured:
+*   Node.js (v18.17 or higher)
+*   A MongoDB Atlas Cluster (Free tier is sufficient)
+*   A Groq API Account
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Environment Setup
 
-## Learn More
+Create a `.env.local` file in the root directory of the project and add the following variables. **Never commit this file to version control.**
 
-To learn more about Next.js, take a look at the following resources:
+```env
+# MongoDB Connection String
+MONGODB_URI="mongodb+srv://<username>:<password>@cluster.mongodb.net/cy-graph?retryWrites=true&w=majority"
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# NextAuth Configuration
+NEXTAUTH_URL="http://localhost:3000"
+# Generate a secret using: openssl rand -base64 32
+NEXTAUTH_SECRET="your_generated_random_string_here"
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# Groq API Key for AI Incident Reports
+GROQ_API_KEY="gsk_your_groq_api_key_here"

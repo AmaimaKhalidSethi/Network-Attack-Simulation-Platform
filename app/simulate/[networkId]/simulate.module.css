@@ -1,0 +1,56 @@
+.container { height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+.loading { height: 100vh; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; color: var(--cyan); }
+.statusPill { padding: 4px 12px; border-radius: 20px; font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; background: rgba(0,212,255,0.1); border: 1px solid var(--cyan); color: var(--cyan); }
+.main { display: flex; flex: 1; height: calc(100vh - 62px); }
+.leftPanel { width: 280px; padding: 24px; display: flex; flex-direction: column; gap: 24px; border-radius: 0; border-top: none; border-bottom: none; border-left: none; }
+.rightPanel { width: 320px; padding: 24px; display: flex; flex-direction: column; gap: 20px; border-radius: 0; border-top: none; border-bottom: none; border-right: none; overflow-y: auto; }
+.graphArea { flex: 1; position: relative; }
+.configSection label { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--white-dim); margin-bottom: 8px; display: block; }
+.selectionBox { padding: 12px; background: rgba(0,0,0,0.3); border: 1px dashed var(--cyan); border-radius: 4px; font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--cyan); text-align: center; }
+.select { width: 100%; padding: 12px; background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); color: white; border-radius: 4px; outline: none; }
+.placeholder { padding: 40px 20px; text-align: center; color: var(--white-dim); border: 1px dashed rgba(255,255,255,0.2); border-radius: 8px; font-size: 0.9rem; }
+.resultsContent { display: flex; flex-direction: column; gap: 20px; }
+.statBox { text-align: center; padding: 20px; background: rgba(255,59,92,0.1); border: 1px solid rgba(255,59,92,0.3); border-radius: 8px; }
+.statLarge { font-size: 3rem; font-family: 'Syne', sans-serif; font-weight: 800; color: var(--crimson); }
+.statLabel { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--white-dim); }
+.aiReport { background: rgba(0,0,0,0.3); padding: 16px; border-radius: 8px; font-size: 0.85rem; line-height: 1.6; color: rgba(255,255,255,0.8); white-space: pre-line; border: 1px solid rgba(192, 132, 252, 0.3); }
+
+/* Live Telemetry Panel Styles */
+.telemetrySection { margin-top: 20px; border-top: 1px dashed rgba(255, 255, 255, 0.1); padding-top: 20px; }
+.counterBox { padding: 15px; background: rgba(0, 212, 255, 0.05); border: 1px solid rgba(0, 212, 255, 0.2); border-radius: 8px; text-align: center; margin-bottom: 20px; }
+.counterValue { font-family: 'Syne', sans-serif; font-size: 2.5rem; font-weight: 800; color: var(--cyan); line-height: 1; margin-bottom: 5px; }
+.counterLabel { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--white-dim); text-transform: uppercase; }
+
+.mitreContainer { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.mitreChip { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: #ff3b5c; background: rgba(255, 59, 92, 0.1); border: 1px solid rgba(255, 59, 92, 0.3); padding: 4px 8px; border-radius: 4px; }
+
+/* Threat Intel Report Terminal */
+.reportTerminal { background: rgba(9, 18, 34, 0.8); padding: 20px; border-radius: 8px; font-size: 0.85rem; line-height: 1.7; color: rgba(255,255,255,0.9); border: 1px solid var(--glass-border); box-shadow: inset 0 0 20px rgba(0,0,0,0.5); overflow-y: auto; flex: 1; }
+.reportTerminal strong { color: var(--cyan); font-family: 'Syne', sans-serif; }
+.reportTerminal li { margin-bottom: 8px; list-style-type: square; margin-left: 20px; }
+.reportTerminal ul { margin-top: 10px; margin-bottom: 10px; }
+.reportTerminal br { display: block; content: ""; margin-top: 8px; }
+
+/* Modal UX */
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modalContent {
+  background: rgba(13, 25, 48, 0.9);
+  border: 1px solid var(--violet);
+  border-radius: 12px;
+  padding: 30px;
+  width: 90%;
+  max-width: 800px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.8), 0 0 20px rgba(192, 132, 252, 0.2);
+}
