@@ -1,6 +1,5 @@
 # Cy-Graph: Network Attack Simulation Platform
-
-Cy-Graph is a production-ready, dark-ops themed Next.js web application designed for cybersecurity education. It allows users to define enterprise network topologies, select vulnerability entry points, launch simulated attacks (like Ransomware, DDoS, and Lateral Movement), and visualize the spread in real-time.
+ A production-ready, dark-ops themed Next.js web application designed for cybersecurity education. It allows users to define enterprise network topologies, select vulnerability entry points, launch simulated attacks (like Ransomware, DDoS, and Lateral Movement), and visualize the spread in real-time.
 
 ## Tech Stack
 
